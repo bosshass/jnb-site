@@ -6,9 +6,7 @@
 /services-coo.html          /services/fractional-cfo/       301
 /services/tax-preparation   /services/bookkeeping-accounting/ 301!
 /services/tax-preparation/  /services/bookkeeping-accounting/ 301!
-/services.html              /services/bookkeeping-accounting/ 301
-/services                   /services/bookkeeping-accounting/ 301
-/services/                  /services/bookkeeping-accounting/ 301
+/services.html              /services/                    301
 /about.html                 /                               301
 /contact.html               /contact/                       301
 /blog.html                  /blog/                          301
