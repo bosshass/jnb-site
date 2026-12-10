@@ -2,14 +2,14 @@
   publish = "."
   command = "echo done"
 
-# Force www (canonical consistency)
+# Canonical host. Netlify Pretty URLs normalizes directory index pages to /path/.
 [[redirects]]
   from = "https://jnbllc.com/*"
   to = "https://www.jnbllc.com/:splat"
   status = 301
   force = true
 
-# Old domain redirects
+# Retired domain, retained as permanent redirect to JNB's main site.
 [[redirects]]
   from = "https://jnbservice.com/*"
   to = "https://www.jnbllc.com/:splat"
@@ -22,28 +22,5 @@
   status = 301
   force = true
 
-# Static file passthrough
-[[redirects]]
-  from = "/sitemap.xml"
-  to = "/sitemap.xml"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/robots.txt"
-  to = "/robots.txt"
-  status = 200
-  force = true
-
-# Old .html routes
-[[redirects]]
-  from = "/*.html"
-  to = "/:splat"
-  status = 301
-  force = true
-
-# SPA catch-all (for any route without its own index.html)
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+# Existing pages have their own index.html. Do not rewrite unknown URLs
+# to the homepage (which produced soft-404 / thin-page responses).
