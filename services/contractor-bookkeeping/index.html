@@ -199,7 +199,7 @@
       var a=e.target.closest('a[href]');
       if(!a)return;
       var href=a.getAttribute('href')||'';
-      if(href.startsWith('tel:')||href.startsWith('mailto:')||href.startsWith('/contact')){
+      if(href.startsWith('tel:')||href.startsWith('mailto:')||href.startsWith('/contact/')){
         gtag('event','contact_click',{contact_method:href.startsWith('tel:')?'phone':href.startsWith('mailto:')?'email':'contact_page',page_path:location.pathname});
       }
     });
