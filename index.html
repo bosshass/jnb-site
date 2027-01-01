@@ -112,7 +112,8 @@
           // Place the recurring-bookkeeping offer directly after the home hero.
           if((location.pathname==='/'||location.pathname==='/index.html')&&!root.querySelector('#jnb-monthly-spotlight')){
             var main=root.querySelector('main');
-            var hero=main&&main.querySelector('section');
+            var heading=root.querySelector('h1');
+            var hero=(main&&main.querySelector('section'))||(heading&&heading.closest('section'));
             if(hero){
               var promo=document.createElement('section');
               promo.id='jnb-monthly-spotlight';
